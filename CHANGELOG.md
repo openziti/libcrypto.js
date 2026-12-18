@@ -1,3 +1,7 @@
+## [0.26.2](https://github.com/openziti/libcrypto.js/compare/v0.26.1...v0.26.2) (2026-12-18)
+
+
+
 ## [0.26.1](https://github.com/openziti/libcrypto.js/compare/v0.26.0...v0.26.1) (2026-12-18)
 
 
